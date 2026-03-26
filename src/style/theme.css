@@ -1,0 +1,18 @@
+/* styles/theme.css */
+
+:root {
+    --bg-color: #ffffff;
+    --text-color: #111827;
+    --card-bg: #f9fafb;
+    --primary: #ff6b00;
+    --border-color: #e5e7eb;
+  }
+  
+  /* Dark Mode */
+  body.dark {
+    --bg-color: #111827;
+    --text-color: #f9fafb;
+    --card-bg: #1f2937;
+    --primary: #ff8c42;
+    --border-color: #374151;
+  }

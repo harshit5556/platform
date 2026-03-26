@@ -1,0 +1,9 @@
+:root {
+    --bg-color: #ffffff;
+    --text-color: #111827;
+  }
+  
+  body.dark {
+    --bg-color: #111827;
+    --text-color: #f9fafb;
+  }

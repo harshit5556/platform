@@ -1,0 +1,44 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background: white;
+  }
+  
+  /* LEFT SIDE */
+  .nav-left h2 {
+    margin: 0;
+  }
+  
+  .nav-left p {
+    font-size: 14px;
+    color: gray;
+    margin-top: 4px;
+  }
+  
+  /* RIGHT SIDE */
+  .nav-right {
+    display: flex;
+    gap: 5px;
+  }
+  
+  /* CIRCLE BUTTON */
+  .icon-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .line {
+    width: 100%;
+    height: 1px;
+    background: #e5e7eb; /* light gray looks better */
+    margin-top: 10px;
+  }
